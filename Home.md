@@ -1,4 +1,5 @@
-> This is what the frontend plugin shows.
+> This is what the frontend plugin of the extension shows.
+> MyValueMapper just removes all non-numbers.
 
 ## With aspects
 
