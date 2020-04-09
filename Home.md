@@ -90,10 +90,10 @@ This works only if the parameters are excludes from cHash. And it does not work 
 ```
 // LocalConfiguration.php: 
 'FE' => ['cacheHash' => ['excludedParameters' => [
-...
-'tx_jukusiteconf_myplugin[param0]', 'tx_jukusiteconf_myplugin[param1]','tx_jukusiteconf_myplugin[param2]'
-...
-],]
+  'tx_jukusiteconf_myplugin[param0]', 
+  'tx_jukusiteconf_myplugin[param1]',
+  'tx_jukusiteconf_myplugin[param2]'
+]]]
 ```
 
 ```
